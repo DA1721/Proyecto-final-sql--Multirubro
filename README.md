@@ -4,9 +4,11 @@
    Autor : Dora Alegre  -  Comisión: N°93630
 
 ------------------------------------------------------------------------------------------------------------
+
 # Análisis de Ventas E-Commerce con SQL (PostgreSQL)
  Proyecto integral de modelado de datos, limpieza y análisis de negocio sobre una base de datos relacional de comercio electrónico desarrollada en PostgreSQL.
- El objetivo es transformar registros transaccionales en indicadores accionables para la toma de decisiones comerciales, financieras y de catálogo. ---
+ El objetivo es transformar registros transaccionales en indicadores accionables para la toma de decisiones comerciales, financieras y de catálogo. 
+
 -------------------------------------------------------------------------------------------------------------
 
  ## Estructura del Repositorio 
