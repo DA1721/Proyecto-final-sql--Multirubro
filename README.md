@@ -1,24 +1,26 @@
   PROYECTO FINAL (CAPSTONE) - SQL / PostgreSQL-Multirubro
-   Archivo : analisis.sql
+   Archivo : README.md
    Base: capstone_project  (Multirubro)
    Autor : Dora Alegre  -  Comisión: N°93630
-===================================================================
 
+------------------------------------------------------------------------------------------------------------
 # Análisis de Ventas E-Commerce con SQL (PostgreSQL)
  Proyecto integral de modelado de datos, limpieza y análisis de negocio sobre una base de datos relacional de comercio electrónico desarrollada en PostgreSQL.
  El objetivo es transformar registros transaccionales en indicadores accionables para la toma de decisiones comerciales, financieras y de catálogo. ---
-===================================================================
+-------------------------------------------------------------------------------------------------------------
+
  ## Estructura del Repositorio 
 - `estructura.sql`: Creación de la base de datos, definición de tablas, claves primarias/foráneas, restricciones de integridad y carga inicial de datos (incluyendo valores `NULL` controlados para auditoría). 
 - `analisis.sql`: Bloque de auditoría de calidad de datos y 5 consultas analíticas con `JOIN`, `COALESCE`, CTEs (`WITH`), `CASE WHEN` y Window Functions (`RANK()`, `SUM() OVER ()`).
- - `README.md`: Documentación técnica, criterios de negocio, hallazgos y recomendaciones. -
- - 
-## Modelo de Datos La base está normalizada en 5 tablas relacionales:
+ - `README.md`: Documentación técnica, criterios de negocio, hallazgos y recomendaciones. 
+ 
+## Modelo de Datos 
+La base está normalizada en 5 tablas relacionales:
  1. `categorias`: Rubros del catálogo (`Electrónica`, `Hogar`, `Deportes`, `Indumentaria`, `Libros`). 
 2. `productos`: Catálogo con precio de lista, stock, categoría y estado de publicación (`activo`). 
 3. `clientes`: Datos maestros de los compradores.
  4. `pedidos`: Cabecera de cada orden con fecha, estado (`entregado`, `enviado`, `pendiente`, `cancelado`), método de pago y costo de envío.
- 59. `detalle_pedidos`: Líneas de producto por pedido (cantidad, precio unitario y descuento aplicado). -
+ 5. `detalle_pedidos`: Líneas de producto por pedido (cantidad, precio unitario y descuento aplicado). -
       
 ## Auditoría y Reglas de Limpieza de Datos
  Antes de calcular métricas financieras se auditaron valores faltantes (`NULL`) y estados de pedido:
